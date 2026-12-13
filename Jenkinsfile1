@@ -8,7 +8,7 @@ pipeline {
 
     stages {
 
-        // Stage 1: Checkout source code
+        // Stage 1: Checkohghvghut source code
         stage('Checkout') {
             steps {
                 git branch: 'main',
